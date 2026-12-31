@@ -1,4 +1,9 @@
-# n8n AI Voice Assistant
+# 🎙️ n8n AI Voice Assistant
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--5_mini-412991?style=flat-square&logo=openai&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-speech-000000?style=flat-square&logo=elevenlabs&logoColor=white)
+![Webhook](https://img.shields.io/badge/API-Webhook-555555?style=flat-square)
 
 An n8n workflow that receives an audio upload, transcribes it with ElevenLabs, generates a reply with OpenAI, and returns a spoken response.
 
@@ -107,3 +112,7 @@ The supplied webhook has no authentication configured. Before exposing it public
 
 - `workflows/ai-voice-assistant.json` — sanitized importable workflow.
 - `.gitignore` — excludes local secrets and sample audio.
+
+---
+
+Built by **[Abdalrahman Fatafta](https://github.com/abed-fataftah)** · [abedautomation.com](https://abedautomation.com/) · See my other [n8n AI workflows](https://github.com/abed-fataftah?tab=repositories&q=n8n)
